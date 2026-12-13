@@ -1,12 +1,6 @@
 {
   "name": "WinterServer",
   "image": "https://microsoft.com",
-  "features": {
-    "ghcr.io/devcontainers/features/java:1": {
-      "version": "25"
-    },
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
-  },
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y tmux",
+  "postCreateCommand": "sudo apk update && sudo apk add tmux openjdk25-jre-headless curl bash && curl -fsSL https://playit.gg | bash -s -- -y",
   "postStartCommand": "bash -c 'nohup /workspaces/WinterServer/start-all.sh > /tmp/start-all.log 2>&1 &'"
 }
