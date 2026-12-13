@@ -1,21 +1,27 @@
-[10:10:50] [ServerMain/WARN]: Did not find udev library in operating system. Some features may not work. java.lang.IllegalArgumentException: Cannot open library: libudev (tried udev, libudev.so.1, libudev.so.0)
-[10:10:58] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[10:11:00] [Worker-Main-1/INFO]: No existing world data, creating new world
-[10:11:02] [Worker-Main-1/INFO]: Loaded 1919 advancements
-[10:11:02] [Server thread/INFO]: Starting minecraft server version 26.4
-[10:11:02] [Server thread/INFO]: Loading properties
-[10:11:02] [Server thread/INFO]: Default game type: SURVIVAL
-[10:11:02] [Server thread/INFO]: Starting Minecraft server on *:25565
-[10:11:02] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[10:11:02] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[10:11:02] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[10:11:02] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[10:11:02] [Server thread/INFO]: Preparing level "world"
-[10:11:03] [Server thread/INFO]: Selecting global world spawn...
-[10:11:10] [Server thread/INFO]: Loading 0 persistent chunks...
-[10:11:10] [Server thread/INFO]: Preparing spawn area: 100%
-[10:11:10] [Server thread/INFO]: Time elapsed: 7229 ms
-[10:11:10] [Server thread/INFO]: Done (7.502s)! For help, type "help"
-[10:11:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[10:11:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[10:11:10] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10:49:44] [ServerMain/WARN]: Did not find udev library in operating system. Some features may not work. java.lang.IllegalArgumentException: Cannot open library: libudev (tried udev, libudev.so.1, libudev.so.0)
+[10:49:52] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[10:49:56] [Worker-Main-1/INFO]: Loaded 1919 advancements
+[10:49:56] [Server thread/INFO]: Starting minecraft server version 26.4
+[10:49:56] [Server thread/INFO]: Loading properties
+[10:49:56] [Server thread/INFO]: Default game type: SURVIVAL
+[10:49:56] [Server thread/INFO]: Starting Minecraft server on *:25565
+[10:49:56] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[10:49:56] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[10:49:56] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[10:49:56] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[10:49:56] [Server thread/INFO]: Preparing level "world"
+[10:49:57] [Server thread/INFO]: Loading 0 persistent chunks...
+[10:49:57] [Server thread/INFO]: Preparing spawn area: 100%
+[10:49:57] [Server thread/INFO]: Time elapsed: 15 ms
+[10:49:57] [Server thread/INFO]: Done (0.430s)! For help, type "help"
+[10:49:57] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[10:49:57] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[10:49:57] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10:49:57] [Server thread/INFO]: System chat: Whitelist is now turned off
+[10:50:16] [Server thread/INFO]: Async[/127.131.212.118:59323] logged in with entity id 7 at (-11.5, 149.0, 88.5)
+[10:50:16] [Server thread/INFO]: System chat: Async joined the game
+[10:50:59] [Server thread/INFO]: Player Async standing on air - force-sending blocks below
+[10:51:09] [Server thread/INFO]: Player Async standing on air - force-sending blocks below
+[10:57:39] [Server thread/INFO]: Async lost connection: Disconnected
+[10:57:39] [Server thread/INFO]: System chat: Async left the game
+[11:07:39] [Server thread/INFO]: Server empty for 600 seconds, pausing
