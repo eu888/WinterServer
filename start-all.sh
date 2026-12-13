@@ -53,7 +53,7 @@ fi
 # Start Minecraft
 if ! tmux has-session -t "$SESSION_NAME" 2>/dev/null; then
     tmux new-session -d -s "$SESSION_NAME" \
-        "cd '$SERVER_DIR' && exec java -Xms1G -Xmx4G -jar server.jar nogui >> '$SERVER_LOG' 2>&1"
+        "cd '$SERVER_DIR' && exec java -Xms4G -Xmx6G -jar server.jar nogui >> '$SERVER_LOG' 2>&1"
 
     echo "[boot] Started Minecraft"
 else
