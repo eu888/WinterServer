@@ -8,5 +8,5 @@
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y tmux",
-  "postStartCommand": "bash -c 'nohup $HOME/start-all.sh > /tmp/start-all.log 2>&1 &'"
+  "postStartCommand": "bash -c 'nohup /workspaces/WinterServer/start-all.sh > /tmp/start-all.log 2>&1 &'"
 }
