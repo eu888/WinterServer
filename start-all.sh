@@ -2,15 +2,22 @@
 #!/usr/bin/env bash
 set -Eeuo pipefail
 
-SERVER_DIR="/workspaces/WinterServer"
+SERVER_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 SESSION_NAME="gameserver"
 TUNNEL_SESSION="playit"
 
 PLAYIT_LOG="/tmp/playit.log"
 SERVER_LOG="/tmp/gameserver.log"
 ENV_FILE="$SERVER_DIR/.playit.env"
+SECRET_FILE="$SERVER_DIR/.playit.secret"
+PAPER_JAR="$SERVER_DIR/paper.jar"
+PLAYIT_SOCKET="${PLAYIT_SOCKET:-/tmp/winterserver-playit-${UID:-$(id -u)}.sock}"
 
-# Verify environment
+# Keep defaults conservative for shared/container environments. Override with
+# SERVER_XMS and SERVER_XMX when starting a dedicated host.
+SERVER_XMS="${SERVER_XMS:-2G}"
+SERVER_XMX="${SERVER_XMX:-3G}"
+
 [[ -d "$SERVER_DIR" ]] || {
     echo "[error] Server directory not found"
     exit 1
@@ -21,11 +28,9 @@ ENV_FILE="$SERVER_DIR/.playit.env"
     exit 1
 }
 
-# Load credentials
 source "$ENV_FILE"
 : "${SECRET_KEY:?SECRET_KEY is missing}"
 
-# Verify dependencies
 for cmd in tmux java playitd; do
     command -v "$cmd" >/dev/null 2>&1 || {
         echo "[error] Missing dependency: $cmd"
@@ -33,31 +38,44 @@ for cmd in tmux java playitd; do
     }
 done
 
-[[ -f "$SERVER_DIR/server.jar" ]] || {
-    echo "[error] server.jar not found"
+[[ -f "$PAPER_JAR" ]] || {
+    echo "[error] paper.jar not found"
     exit 1
 }
 
-# Start Playit daemon
 if ! tmux has-session -t "$TUNNEL_SESSION" 2>/dev/null; then
-    sudo -v
-
+    rm -f -- "$PLAYIT_SOCKET"
+    umask 077
+    printf '%s\n' "$SECRET_KEY" > "$SECRET_FILE"
     tmux new-session -d -s "$TUNNEL_SESSION" \
-        "cd '$SERVER_DIR' && exec sudo -n playitd --secret '$SECRET_KEY' >> '$PLAYIT_LOG' 2>&1"
+        "cd '$SERVER_DIR' && exec playitd --secret-path '$SECRET_FILE' --socket-path '$PLAYIT_SOCKET' >> '$PLAYIT_LOG' 2>&1"
 
     echo "[boot] Started Playit"
 else
     echo "[boot] Playit already running"
 fi
 
-# Start Minecraft
 if ! tmux has-session -t "$SESSION_NAME" 2>/dev/null; then
     tmux new-session -d -s "$SESSION_NAME" \
-        "cd '$SERVER_DIR' && exec java -Xms4G -Xmx6G -jar server.jar nogui >> '$SERVER_LOG' 2>&1"
+        "cd '$SERVER_DIR' && exec java \
+        -Xms'$SERVER_XMS' -Xmx'$SERVER_XMX' \
+        -XX:+UseG1GC \
+        -XX:+ParallelRefProcEnabled \
+        -XX:+PerfDisableSharedMem \
+        -XX:+UseStringDeduplication \
+        -XX:MaxGCPauseMillis=200 \
+        -XX:+UnlockExperimentalVMOptions \
+        -XX:G1NewSizePercent=30 \
+        -XX:G1MaxNewSizePercent=40 \
+        -XX:G1HeapRegionSize=8M \
+        -XX:G1ReservePercent=20 \
+        -Dusing.aikars.flags=https://mcflags.emc.gs \
+        -Daikars.new.flags=true \
+        -jar '$PAPER_JAR' --nogui >> '$SERVER_LOG' 2>&1"
 
-    echo "[boot] Started Minecraft"
+    echo "[boot] Started Paper Minecraft"
 else
-    echo "[boot] Minecraft already running"
+    echo "[boot] Paper Minecraft already running"
 fi
 
 echo "[boot] Startup completed"

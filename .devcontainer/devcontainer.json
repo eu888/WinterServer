@@ -2,5 +2,5 @@
   "name": "WinterServer",
   "image": "mcr.microsoft.com/devcontainers/base:alpine",
   "postCreateCommand": "sudo apk update && sudo apk add tmux openjdk25-jre-headless curl bash git-lfs && git lfs install && curl -fsSL https://packages.playit.gg/install.sh | bash -s -- -y",
-  "postStartCommand": "bash -c 'nohup /workspaces/WinterServer/start-all.sh > /tmp/start-all.log 2>&1 &'"
+  "postStartCommand": "/workspaces/WinterServer/start-all.sh"
 }

@@ -1,0 +1,15 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Async",
+      "uniqueId": "dcc90a24-69c9-36c4-b092-9283c125074f"
+    },
+    "time": 1797366009798,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/5Q0oTiCLgH"
+    }
+  }
+]
