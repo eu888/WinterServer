@@ -1,94 +1,133 @@
-[20:00:41] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-alpine-r0; Alpine null) on Linux 6.8.0-1073-azure (amd64)
-[20:00:41] [ServerMain/INFO]: [bootstrap] Loading Paper 26.4-67-main@b22115c (2026-12-13T15:34:53Z) for Minecraft 26.4
-[20:00:41] [CrashReport preload thread/WARN]: [oshi.ffm.platform.linux.UdevFunctions] Did not find udev library in operating system. Some features may not work. java.lang.IllegalArgumentException: Cannot open library: libudev (tried udev, libudev.so.1, libudev.so.0)
-[20:00:42] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[20:00:42] [ServerMain/INFO]: [PluginInitializerManager] Initialized 2 plugins
-[20:00:42] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+[20:51:54] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5.1+2-alpine-r0; Alpine null) on Linux 6.8.0-1073-azure (amd64)
+[20:51:54] [ServerMain/INFO]: [bootstrap] Loading Paper 26.4-67-main@b22115c (2026-12-13T15:34:53Z) for Minecraft 26.4
+[20:51:55] [CrashReport preload thread/WARN]: [oshi.ffm.platform.linux.UdevFunctions] Did not find udev library in operating system. Some features may not work. java.lang.IllegalArgumentException: Cannot open library: libudev (tried udev, libudev.so.1, libudev.so.0)
+[20:51:57] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[20:51:59] [ServerMain/INFO]: [PluginInitializerManager] Initialized 3 plugins
+[20:51:59] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
  - Chunky (1.5.120)
-[20:00:42] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
- - SkinsRestorer (15.12.7)
-[20:00:50] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[20:00:51] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[20:00:53] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 2,902.6ms
-[20:01:00] [Worker-Main-1/INFO]: Loaded 1919 advancements
-[20:01:00] [Server thread/INFO]: Starting minecraft server version 26.4
-[20:01:00] [Server thread/INFO]: Loading properties
-[20:01:01] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
-[20:01:01] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
-[20:01:01] [Server thread/INFO]: This server is running Paper version 26.4-67-main@b22115c (2026-12-13T15:34:53Z) (Implementing API version 26.4.build.67-alpha)
-[20:01:01] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[20:01:01] [Server thread/INFO]: [com.destroystokyo.paper.console.PaperConsole] No terminal; using plain console input and output
-[20:01:01] [Server thread/INFO]: Default game type: SURVIVAL
-[20:01:01] [Server thread/INFO]: Starting Minecraft server on *:25565
-[20:01:02] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64, musl) compression from Velocity.
-[20:01:02] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64, musl) cipher from Velocity.
-[20:01:02] [Server thread/INFO]: [Chunky] Loading server plugin Chunky v1.5.120
-[20:01:02] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.7
-[20:01:02] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.7
-[20:01:04] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.4.0.
-[20:01:05] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
-[20:01:05] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[20:01:05] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[20:01:05] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[20:01:05] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[20:01:05] [Server thread/INFO]: Preparing level "world"
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.7
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 14fdec7
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
-[20:01:06] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
-[20:01:07] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[20:01:07] [Server thread/INFO]: Prepared spawn area in 1 ms
-[20:01:07] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[20:01:07] [Server thread/INFO]: Prepared spawn area in 1 ms
-[20:01:07] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[20:01:07] [Server thread/INFO]: Prepared spawn area in 1 ms
-[20:01:07] [Server thread/INFO]: Done preparing level "world" (1.733s)
-[20:01:07] [Server thread/INFO]: [Chunky] Enabling Chunky v1.5.120
-[20:01:07] [Server thread/INFO]: [spark] Starting background profiler...
-[20:01:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[20:01:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[20:01:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[20:01:08] [Server thread/INFO]: Running delayed init tasks
-[20:01:08] [Server thread/INFO]: Done (27.893s)! For help, type "help"
-[20:01:08] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 4 builds behind ***
-[20:01:08] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
-[20:06:36] [Server thread/INFO]: System chat: Stopping the server
-[20:06:36] [Server thread/INFO]: Stopping server
-[20:06:36] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.7
-[20:06:36] [Server thread/INFO]: [Chunky] Disabling Chunky v1.5.120
-[20:06:36] [Server thread/INFO]: Saving players
-[20:06:36] [Server thread/INFO]: Saving worlds
-[20:06:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[20:06:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[20:06:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[20:06:36] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[20:06:36] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[20:06:36] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[20:06:36] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[20:06:36] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[20:51:59] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (2):
+ - AntiXray (4.4.0), SkinsRestorer (15.12.7)
+[20:52:16] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[20:52:17] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[20:52:18] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 1,920.5ms
+[20:52:24] [Worker-Main-1/INFO]: Loaded 1919 advancements
+[20:52:24] [Server thread/INFO]: Starting minecraft server version 26.4
+[20:52:24] [Server thread/INFO]: Loading properties
+[20:52:24] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (CPU feature flag)
+[20:52:24] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[20:52:25] [Server thread/INFO]: This server is running Paper version 26.4-67-main@b22115c (2026-12-13T15:34:53Z) (Implementing API version 26.4.build.67-alpha)
+[20:52:25] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[20:52:26] [Server thread/INFO]: [com.destroystokyo.paper.console.PaperConsole] No terminal; using plain console input and output
+[20:52:26] [Server thread/INFO]: Default game type: SURVIVAL
+[20:52:26] [Server thread/INFO]: Starting Minecraft server on *:25565
+[20:52:26] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64, musl) compression from Velocity.
+[20:52:26] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64, musl) cipher from Velocity.
+[20:52:26] [Server thread/INFO]: [AntiXray] Loading server plugin AntiXray v4.4.0
+[20:52:26] [Server thread/INFO]: [Chunky] Loading server plugin Chunky v1.5.120
+[20:52:26] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.7
+[20:52:27] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.7
+[20:52:28] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.4.0.
+[20:52:29] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[20:52:29] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[20:52:29] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[20:52:29] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[20:52:29] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[20:52:29] [Server thread/INFO]: Preparing level "world"
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.7
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 14fdec7
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[20:52:30] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[20:52:31] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[20:52:31] [Server thread/INFO]: Prepared spawn area in 3 ms
+[20:52:31] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[20:52:31] [Server thread/INFO]: Prepared spawn area in 1 ms
+[20:52:31] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[20:52:31] [Server thread/INFO]: Prepared spawn area in 2 ms
+[20:52:31] [Server thread/INFO]: Done preparing level "world" (1.649s)
+[20:52:31] [Server thread/INFO]: [AntiXray] Enabling AntiXray v4.4.0
+[20:52:33] [Server thread/INFO]: [AntiXray] Packet engine self-test OK (world, 1076 ores, 1076 obfuscated, 75.53 ms).
+[20:52:33] [Server thread/INFO]: [AntiXray] AntiXray v4.4.0 enabled — engine: packet (obfuscation inside the chunk packet), server: Paper 26.4
+[20:52:33] [Server thread/INFO]: [Chunky] Enabling Chunky v1.5.120
+[20:52:34] [Server thread/INFO]: [spark] Starting background profiler...
+[20:52:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[20:52:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[20:52:35] [User Authenticator #0/INFO]: UUID of player nefeafi is f13225f4-23f1-3c18-b709-b0dd2979cc8b
+[20:52:35] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[20:52:35] [Server thread/INFO]: Running delayed init tasks
+[20:52:35] [Server thread/INFO]: Done (43.479s)! For help, type "help"
+[20:52:36] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 4 builds behind ***
+[20:52:36] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[20:52:36] [Server thread/WARN]: [ca.spottedleaf.dataconverter.minecraft.MCDataConverter] Passing on conversion to Vanilla converters to version: 5136
+[20:52:39] [Server thread/INFO]: System chat: nefeafi joined the game
+[20:52:39] [Server thread/INFO]: nefeafi[/127.221.3.133:55349] logged in with entity id 50 at ([minecraft:overworld]-401.17824744588137, 129.11425927506423, 369.71185920772047)
+[20:52:44] [User Authenticator #1/INFO]: UUID of player Vettrilius is 0e9cc984-a592-3a34-9625-23bed10c354f
+[20:52:46] [Server thread/INFO]: System chat: Vettrilius joined the game
+[20:52:46] [Server thread/INFO]: Vettrilius[/127.209.114.33:55611] logged in with entity id 168 at ([minecraft:overworld]-258.73005875451145, 96.162141421027, 403.3630875703087)
+[20:52:51] [User Authenticator #2/INFO]: UUID of player KenobiGod is 6f181c7e-0802-3889-bc6b-e188a245c018
+[20:52:53] [Server thread/INFO]: System chat: KenobiGod joined the game
+[20:52:53] [Server thread/INFO]: KenobiGod[/127.132.3.127:60531] logged in with entity id 408 at ([minecraft:overworld]-111.92435435838523, 139.44858195367453, 14.300000011920929)
+[20:52:55] [User Authenticator #3/INFO]: UUID of player outtxb00 is 10aae3c4-25e4-354e-ac2a-fae15add781e
+[20:52:58] [Server thread/INFO]: System chat: outtxb00 joined the game
+[20:52:58] [Server thread/INFO]: outtxb00[/127.8.242.253:56595] logged in with entity id 474 at ([minecraft:overworld]114.57806487405264, 191.0, -3.8336434905413586)
+[20:53:05] [User Authenticator #4/INFO]: UUID of player adryancic is 6eb98282-0a84-32f4-bdc8-e58f3d2d2fad
+[20:53:09] [Server thread/INFO]: System chat: adryancic joined the game
+[20:53:09] [Server thread/INFO]: adryancic[/127.98.253.143:40105] logged in with entity id 819 at ([minecraft:overworld]569.6999999880791, 64.41999998688698, -2833.726591691157)
+[20:53:09] [User Authenticator #5/INFO]: UUID of player Async is dcc90a24-69c9-36c4-b092-9283c125074f
+[20:53:13] [Server thread/INFO]: System chat: Async joined the game
+[20:53:13] [Server thread/INFO]: Async[/127.131.212.118:44373] logged in with entity id 875 at ([minecraft:overworld]-28.958344276391305, 88.0, 257.8508301545989)
+[20:53:35] [User Authenticator #6/INFO]: UUID of player vlad1slaw_ is 4c9da354-7eaf-3871-bc83-f96182529fae
+[20:53:36] [Server thread/INFO]: System chat: vlad1slaw_ joined the game
+[20:53:36] [Server thread/INFO]: vlad1slaw_[/127.195.35.24:46807] logged in with entity id 1328 at ([minecraft:overworld]381.4804325776634, 96.0, 335.7052402197802)
+[20:53:56] [User Authenticator #7/INFO]: UUID of player Negro is e1f23e55-fddd-3259-a973-6f02e2e6232c
+[20:53:57] [Server thread/INFO]: System chat: Negro joined the game
+[20:53:57] [Server thread/INFO]: Negro[/127.216.86.125:52315] logged in with entity id 1750 at ([minecraft:overworld]128.30000001192093, 207.0, 79.5934022442947)
+[20:56:38] [Server thread/INFO]: System chat: vlad1slaw_ has made the advancement [Stone Age]
+[20:57:45] [Server thread/INFO]: System chat: vlad1slaw_ has made the advancement [Monster Hunter]
+[20:59:54] [Server thread/INFO]: Stopping server
+[20:59:54] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.7
+[20:59:54] [Server thread/INFO]: [Chunky] Disabling Chunky v1.5.120
+[20:59:54] [Server thread/INFO]: [AntiXray] Disabling AntiXray v4.4.0
+[20:59:54] [Server thread/INFO]: Saving players
+[20:59:55] [Server thread/INFO]: nefeafi lost connection: Server closed
+[20:59:55] [Server thread/INFO]: Vettrilius lost connection: Server closed
+[20:59:55] [Server thread/INFO]: KenobiGod lost connection: Server closed
+[20:59:55] [Server thread/INFO]: outtxb00 lost connection: Server closed
+[20:59:55] [Server thread/INFO]: adryancic lost connection: Server closed
+[20:59:55] [Server thread/INFO]: Async lost connection: Server closed
+[20:59:55] [Server thread/INFO]: vlad1slaw_ lost connection: Server closed
+[20:59:55] [Server thread/INFO]: Negro lost connection: Server closed
+[20:59:55] [Server thread/INFO]: Saving worlds
+[20:59:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[20:59:55] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[20:59:55] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[20:59:55] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[21:00:05] [Server thread/INFO]: [ChunkHolderManager] Saved 3273 block chunks, 3038 entity chunks, 22 poi chunks in world 'minecraft:overworld' in 10.08s
+[21:00:05] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[21:00:05] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[21:00:05] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:00:05] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[21:00:05] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[21:00:05] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Saved 696 block chunks, 696 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 2.12s
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[21:00:08] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[21:00:08] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[21:00:08] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[21:00:08] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[21:00:08] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[21:00:08] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

@@ -15,8 +15,8 @@ PLAYIT_SOCKET="${PLAYIT_SOCKET:-/tmp/winterserver-playit-${UID:-$(id -u)}.sock}"
 
 # Keep defaults conservative for shared/container environments. Override with
 # SERVER_XMS and SERVER_XMX when starting a dedicated host.
-SERVER_XMS="${SERVER_XMS:-2G}"
-SERVER_XMX="${SERVER_XMX:-3G}"
+SERVER_XMS="${SERVER_XMS:-512M}"
+SERVER_XMX="${SERVER_XMX:-2G}"
 
 [[ -d "$SERVER_DIR" ]] || {
     echo "[error] Server directory not found"
